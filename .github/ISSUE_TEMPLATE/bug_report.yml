@@ -1,0 +1,98 @@
+name: Bug Report
+description: Report a bug, crash, formatting issue, or unexpected behavior in DocPivot.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **DocPivot**!
+
+        > **Privacy Warning:** Please **do NOT attach confidential documents**, client contracts, private spreadsheets, real API keys, authentication codes, or unredacted personal data to public issues. If reproducing an issue requires sensitive files, email [support@docpivot.app](mailto:support@docpivot.app) instead.
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      description: Which platform and architecture are you running DocPivot on?
+      options:
+        - macOS (Apple Silicon - M1/M2/M3/M4)
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      description: Check the version shown in DocPivot or the installer filename.
+      placeholder: v1.0.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Editor / Area
+      description: Which editor or feature area is affected?
+      options:
+        - Word (.docx / Track Changes / Export)
+        - Excel (.xlsx / Pyodide WASM sandbox)
+        - PDF (.pdf / Citations / Conflict check / PDF-to-Word)
+        - PowerPoint (.pptx)
+        - Canvas (.qcanvas / Excalidraw)
+        - Knowledge Base (PKB)
+        - Memory
+        - Skills & MCP
+        - BYOK / Local Models (OpenAI, Gemini, OpenRouter, Groq, Ollama, LM Studio, vLLM)
+        - Billing / Credits / Account
+        - Installer / Signing / Updates / Crash
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the steps needed to reproduce the issue.
+      placeholder: |
+        1. Open project (or built-in Sample Project)...
+        2. Select file...
+        3. Run prompt or click...
+        4. Observe error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What actually happened? Include any error message text (redacted as needed).
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context (Optional)
+      description: Redacted screenshots, model provider used (e.g., Hosted Gemini vs local Ollama), or frequency. Remember not to share confidential files or API keys.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy-confirm
+    attributes:
+      label: Privacy Check
+      options:
+        - label: I confirm this report contains no confidential documents, API keys, or unredacted personal data.
+          required: true

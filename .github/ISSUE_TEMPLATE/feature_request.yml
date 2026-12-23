@@ -1,0 +1,56 @@
+name: Feature Request
+description: Suggest a new capability, editor enhancement, or workflow improvement for DocPivot.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement to **DocPivot**! Please avoid posting confidential documents, client data, or API keys in public issues.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of DocPivot does this request relate to?
+      options:
+        - Word (.docx / Track Changes / Export)
+        - Excel (.xlsx / Pyodide WASM sandbox)
+        - PDF (.pdf / Citations / Conflict check / PDF-to-Word)
+        - PowerPoint (.pptx)
+        - Canvas (.qcanvas / Excalidraw)
+        - Knowledge Base (PKB)
+        - Memory
+        - Skills & MCP
+        - BYOK / Local Models
+        - Billing / Pricing / Account
+        - Workspace & Version History
+        - Installer / Platform Support
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: Describe the workflow gap or pain point you are trying to solve.
+      placeholder: I'm trying to... and currently it's frustrating because...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe how you would like DocPivot to handle this.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered & Additional Context (Optional)
+      description: Any workarounds you currently use, examples, or redacted mockups.
+    validations:
+      required: false

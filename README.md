@@ -1,0 +1,163 @@
+<div align="center">
+
+<!-- Maintainer note: After uploading brand assets to this repo, you can replace the URL below with assets/docpivot-logo.svg -->
+<a href="https://docpivot.app">
+  <img src="https://docpivot.app/favicon.svg" width="72" height="72" alt="DocPivot logo" />
+</a>
+
+<h1>DocPivot</h1>
+
+<p><strong>Local-first AI Workstation for Office Files</strong></p>
+
+<p>
+  Edit Markdown, Word, Excel, PDF, PowerPoint and Canvas files on macOS and Windows<br />
+  with native OOXML Track Changes, a local Pyodide WASM formula sandbox, and exact page citations.
+</p>
+
+<p>
+  <a href="https://docpivot.app"><img src="https://img.shields.io/badge/Website-docpivot.app-0f766e?style=flat-square" alt="Website: docpivot.app" /></a>
+  <a href="https://github.com/DocPivot/docpivot/releases/latest"><img src="https://img.shields.io/github/v/release/DocPivot/docpivot?label=Latest%20Release&color=0f766e&style=flat-square" alt="Latest Release" /></a>
+  <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-1e293b?style=flat-square" alt="Platform: macOS and Windows" />
+  <a href="https://www.producthunt.com/"><img src="https://img.shields.io/badge/Product%20Hunt-Launch%20Offer%20PH50-da552f?style=flat-square" alt="Product Hunt" /></a>
+</p>
+
+<p>
+  <a href="#download"><strong>Download v1.0.0</strong></a> &middot;
+  <a href="https://docpivot.app">Website</a> &middot;
+  <a href="#pricing">Pricing</a> &middot;
+  <a href="https://github.com/DocPivot/docpivot/releases">Releases</a> &middot;
+  <a href="https://github.com/DocPivot/docpivot/issues">Issue Tracker</a>
+</p>
+
+</div>
+
+---
+
+> **Repository notice:** This public repository distributes **signed desktop installers, release notes, SHA-256 checksums, security disclosures, and community issue tracking** for DocPivot. The DocPivot desktop application itself is **proprietary / source-closed software** and its source code is not hosted here.
+
+<!-- Maintainer note: After uploading screenshots into screenshots/ in this repository, swap the image URL below to a local relative path such as screenshots/workspace-markdown-1440.webp -->
+<p align="center">
+  <a href="https://docpivot.app">
+    <img src="https://docpivot.app/screenshots/workspace-markdown-1440.webp" width="920" alt="DocPivot reviewing inline changes and comments in a Markdown board memo" />
+  </a>
+</p>
+
+---
+
+## Local-first architecture
+
+- **Zero cloud storage** — Files, local indexes and snapshots stay on your computer in `~/DocPivot`.
+- **100% local computation** — Spreadsheet formulas, Python analysis, charts, diffs and annotations run on device.
+- **Private & Local LLM API** — Use private OpenAI-compatible enterprise gateways or local Ollama, LM Studio and vLLM. Remote models receive prompts and the relevant excerpts or attachment context.
+
+## Six Native Editors
+
+1. **Markdown (.md)** — Write in formatted or source view, review inline AI diffs and comments, and export to PDF or Word with one of four Western style sets and US Letter or A4 sizing.
+2. **Word (.docx)** — Review native OOXML Track Changes and AI margin comments in DocPivot or Microsoft Word.
+3. **Excel (.xlsx)** — Verify formulas and run Python in an isolated local Pyodide WASM sandbox. Inspect cell-range diffs before saving.
+4. **PDF (.pdf)** — Follow exact page citations, compare conflicting clauses, and save highlights and margin notes back to the file in PDF Annotation Mode.
+5. **PowerPoint (.pptx)** — Edit slides and keep the figures in a briefing aligned with the local workbook and report.
+6. **Canvas (.qcanvas)** — Build editable data reports with KPI tables, callouts and bar, line, pie, scatter, treemap or Gantt charts. Draw diagrams and approval flows on the whiteboard.
+
+## High-Precision Document Parsing
+
+Compare multi-column documents with extracted text, merged tables, LaTeX equations and scanned OCR results at exact page anchors. Use Export Parsed Markdown to reuse the structure.
+
+---
+
+## Workstation Power
+
+- **Three-Folder Project Workflow**: Every project stays organized into `References/`, `Drafts/`, and `Deliverables/` inside one local root directory so editors can cross-reference files cleanly.
+- **Local Knowledge Base (PKB)**: Cross-project private document library with local semantic retrieval.
+- **Long-Term Project Memory**: Persists terminology conventions, writing preferences, and project facts across sessions.
+- **Reusable Local Skills & MCP**: Save repeatable drafting, review, or formatting workflows as local Skills and extend capabilities via **Model Context Protocol (MCP)**.
+- **Version History & Local Backups** *(format-aware)*:
+  - **Text & Markdown files** (`.md`, `.markdown`, `.txt`, `.html`, `.htm`): automatic snapshots, inline diff comparison, and one-click rollback.
+  - **Office binary files** (`.docx`): automatically preserves the original draft plus the **9 most recent local backups** for restore or save-as recovery.
+- **Built-in English Sample Project**: Start exploring immediately with 4 clean starter files:
+  - `References/Schedule-B-Terms.pdf`
+  - `Drafts/Master-Services-Agreement.docx`
+  - `Drafts/Q4-Budget-Model.xlsx`
+  - `Deliverables/Board-Briefing.pptx`
+
+---
+
+## Model Freedom: Built-in AI or BYOK
+
+- **Start in 15 Seconds (Hosted AI)**
+  - Sign in with your email and a 6-digit verification code — no credit card required.
+  - New eligible accounts receive **$2 in free starter credits**.
+  - Hosted inference is powered by **Google Gemini** with hard spending caps to prevent surprise bills.
+- **Zero-Lock-in BYOK & Local Models (`$0` forever)**
+  - Configure your own API keys at zero DocPivot markup: **OpenAI**, **Google Gemini**, **OpenRouter**, and **Groq**.
+  - Connect keyless local runtimes directly: **Ollama**, **LM Studio**, and **vLLM**.
+- **Privacy Boundary**: Project files, drafts, spreadsheets, slide decks, PDFs, and local indexes stay inside `~/DocPivot`. Only the excerpt or context required for an explicit prompt is sent over TLS to your active model provider. See [SECURITY.md](SECURITY.md) for full details.
+
+---
+
+## Pricing
+
+Every plan includes all six native editors, local `~/DocPivot` storage, and full BYOK / local model support.
+
+| Plan | Price | Hosted AI Credits | Expiration | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **Free Trial** | `$0` | `$2` starter credits | Does not expire | One grant per eligible email; no credit card required |
+| **BYOK** | `$0` | Bring your own key or local model | Not applicable | Zero markup or usage fees paid to DocPivot |
+| **Credits Pack ($10)** | `$10` one-time | `$10` credits | Never expires | No recurring billing |
+| **Credits Pack ($25)** | `$25` one-time | `$28` credits | Never expires | Includes `$3` bonus credits |
+| **Pro Monthly** | `$19 / mo` | `$20` credits / month | Issued each cycle | Launch promo code **`PH50`**: **`$9.50` first month**; cancel anytime |
+
+- **Refund Policy**: 7-day money-back guarantee on your first Pro Monthly payment and on unused credit packs (14 days for billing errors or duplicate charges).
+- **Merchant of Record**: All paid purchases, global cards / Apple Pay, VAT or local sales tax, receipts, and compliant invoices are processed by **Creem**.
+
+---
+
+## Download
+
+All installers are cryptographically signed, and macOS builds are notarized by Apple.
+
+| Platform | Direct CDN Download (`dl.docpivot.app`) | Requirements |
+| :--- | :--- | :--- |
+| **macOS (Apple Silicon)** | [`DocPivot-1.0.0-arm64.dmg`](https://dl.docpivot.app/releases/v1.0.0/DocPivot-1.0.0-arm64.dmg) | M1, M2, M3, M4 Macs (macOS 13+) |
+| **Windows (x64)** | [`DocPivot-Setup-1.0.0-x64.exe`](https://dl.docpivot.app/releases/v1.0.0/DocPivot-Setup-1.0.0-x64.exe) | Windows 10 / 11 (64-bit) |
+
+Mirror downloads and release checksums are also published on [GitHub Releases](https://github.com/DocPivot/docpivot/releases).
+
+### Verify Checksums (SHA-256)
+
+Compare the computed digest against the SHA-256 value published on the matching GitHub Release page (or in [CHANGELOG.md](CHANGELOG.md)):
+
+```bash
+# macOS (Apple Silicon)
+shasum -a 256 DocPivot-1.0.0-arm64.dmg
+```
+
+```powershell
+# Windows (PowerShell)
+Get-FileHash .\DocPivot-Setup-1.0.0-x64.exe -Algorithm SHA256
+```
+
+---
+
+## Feedback, Bugs & Support
+
+- **Bug reports**: Open an issue with the [Bug Report template](.github/ISSUE_TEMPLATE/bug_report.yml) *(never attach confidential documents, API keys, or personal data)*.
+- **Feature requests**: Share ideas via the [Feature Request template](.github/ISSUE_TEMPLATE/feature_request.yml).
+- **Security vulnerabilities**: Follow responsible disclosure instructions in [SECURITY.md](SECURITY.md).
+- **Direct support & billing**: [support@docpivot.app](mailto:support@docpivot.app)
+
+---
+
+## Official Links
+
+- **Website**: [https://docpivot.app](https://docpivot.app)
+- **Pricing**: [https://docpivot.app/pricing/](https://docpivot.app/pricing/)
+- **Terms of Service**: [https://docpivot.app/terms/](https://docpivot.app/terms/)
+- **Privacy Policy**: [https://docpivot.app/privacy/](https://docpivot.app/privacy/)
+- **Refund Policy**: [https://docpivot.app/refund/](https://docpivot.app/refund/)
+- **Release Notes**: [CHANGELOG.md](CHANGELOG.md)
+- **Security Policy**: [SECURITY.md](SECURITY.md)
+
+<p align="center">
+  <sub>Copyright 2026 DocPivot (Independent Developer). All rights reserved.</sub>
+</p>
