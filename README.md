@@ -103,11 +103,9 @@ Every plan includes all six native editors, local `~/DocPivot` storage, and full
 | :--- | :--- | :--- | :--- | :--- |
 | **Free Trial** | `$0` | `$2` starter credits | Does not expire | One grant per eligible email; no credit card required |
 | **BYOK** | `$0` | Bring your own key or local model | Not applicable | Zero markup or usage fees paid to DocPivot |
-| **Credits Pack ($10)** | `$10` one-time | `$10` credits | Never expires | No recurring billing |
-| **Credits Pack ($25)** | `$25` one-time | `$28` credits | Never expires | Includes `$3` bonus credits |
-| **Pro Monthly** | `$19 / mo` | `$20` credits / month | Issued each cycle | Launch promo code **`PH50`**: **`$9.50` first month**; cancel anytime |
+| **Prepaid Credits** | `$5`, `$10`, `$25`, `$50`, or `$100` one-time | Amount paid plus any active bonus | Never expires | No subscriptions or automatic renewals |
 
-- **Refund Policy**: 7-day money-back guarantee on your first Pro Monthly payment and on unused credit packs (14 days for billing errors or duplicate charges).
+- **Refund Policy**: 7-day money-back guarantee on unused prepaid credit packs (14 days for billing errors or duplicate charges).
 - **Merchant of Record**: All paid purchases, global cards / Apple Pay, VAT or local sales tax, receipts, and compliant invoices are processed by **Creem**.
 
 ---
