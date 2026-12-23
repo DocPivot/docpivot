@@ -2,7 +2,7 @@
 
 All notable releases of **DocPivot** desktop installers are documented in this file.
 
-## [v1.0.0] - 2026-12-21
+## [v1.0.0] - 2026-12-23
 
 Initial public release of DocPivot — the local-first AI workstation for Office files on macOS and Windows.
 
@@ -17,12 +17,10 @@ Mirrors are attached to the corresponding [GitHub Release](https://github.com/Do
 
 ### SHA-256 Checksums
 
-<!-- Release automation placeholder: populate real SHA-256 digests when publishing v1.0.0 artifacts. -->
-
 | File | SHA-256 |
 | :--- | :--- |
-| `DocPivot-1.0.0-arm64.dmg` | `TBD_POPULATED_BY_RELEASE_SCRIPT` |
-| `DocPivot-Setup-1.0.0-x64.exe` | `TBD_POPULATED_BY_RELEASE_SCRIPT` |
+| `DocPivot-1.0.0-arm64.dmg` | `0a639fc9f836ed97c9049e62b95bed8a5bf1fbeee446b0559922564f95a53263` |
+| `DocPivot-Setup-1.0.0-x64.exe` | `56f5cb8c5e3297fa9c0773abbd1ae7da0386c7004489292bf6d379d50c4213a1` |
 
 Verify locally before installing:
 
@@ -53,4 +51,4 @@ Get-FileHash .\DocPivot-Setup-1.0.0-x64.exe -Algorithm SHA256
 - **Model Freedom & Billing**:
   - 15-second email + 6-digit OTP sign-in with `$2` free starter credits powered by Google Gemini (with hard spending caps).
   - Free BYOK (`$0`) support for OpenAI, Google Gemini, OpenRouter, Groq, and keyless local Ollama, LM Studio, and vLLM.
-  - Optional Creem-processed Credit Packs (`$10` -> `$10`, `$25` -> `$28`, never expiring) and Pro Monthly (`$19/mo` -> `$20` credits/month; launch code `PH50` gives `$9.50` first month).
+  - Optional Creem-processed one-time prepaid credit packs (`$5`, `$10`, `$25`, `$50`, or `$100` — never expiring, no subscriptions or automatic renewals).
