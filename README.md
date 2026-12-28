@@ -18,12 +18,13 @@
   <a href="https://docpivot.app"><img src="https://img.shields.io/badge/Website-docpivot.app-0f766e?style=flat-square" alt="Website: docpivot.app" /></a>
   <a href="https://github.com/DocPivot/docpivot/releases/latest"><img src="https://img.shields.io/github/v/release/DocPivot/docpivot?label=Latest%20Release&color=0f766e&style=flat-square" alt="Latest Release" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-1e293b?style=flat-square" alt="Platform: macOS and Windows" />
-  <a href="https://www.producthunt.com/"><img src="https://img.shields.io/badge/Product%20Hunt-Launch%20Offer%20PH50-da552f?style=flat-square" alt="Product Hunt" /></a>
+  <a href="https://www.producthunt.com/products/docpivot"><img src="https://img.shields.io/badge/Product%20Hunt-DocPivot-da552f?style=flat-square" alt="Product Hunt" /></a>
 </p>
 
 <p>
-  <a href="#download"><strong>Download v1.0.0</strong></a> &middot;
+  <a href="#download"><strong>Download v1.0.2</strong></a> &middot;
   <a href="https://docpivot.app">Website</a> &middot;
+  <a href="https://www.youtube.com/watch?v=h-2B_hkTowo">Demo Video</a> &middot;
   <a href="#pricing">Pricing</a> &middot;
   <a href="https://github.com/DocPivot/docpivot/releases">Releases</a> &middot;
   <a href="https://github.com/DocPivot/docpivot/issues">Issue Tracker</a>
@@ -46,7 +47,7 @@
 
 ## Local-first architecture
 
-- **Zero cloud storage** — Files, local indexes and snapshots stay on your computer in `~/DocPivot`.
+- **Zero cloud storage** — New projects default to `~/DocPivot`; existing folders opened in place stay where they are while DocPivot stores local project metadata, indexes, and backups inside that folder.
 - **100% local computation** — Spreadsheet formulas, Python analysis, charts, diffs and annotations run on device.
 - **Private & Local LLM API** — Use private OpenAI-compatible enterprise gateways or local Ollama, LM Studio and vLLM. Remote models receive prompts and the relevant excerpts or attachment context.
 
@@ -67,7 +68,7 @@ Compare multi-column documents with extracted text, merged tables, LaTeX equatio
 
 ## Workstation Power
 
-- **Three-Folder Project Workflow**: Every project stays organized into `References/`, `Drafts/`, and `Deliverables/` inside one local root directory so editors can cross-reference files cleanly.
+- **Example Three-Folder Project Layout**: Organize projects with subfolders such as `References/`, `Drafts/`, and `Deliverables/` inside your chosen root folder (or keep your existing folder layout) so editors can cross-reference files cleanly.
 - **Local Knowledge Base (PKB)**: Cross-project private document library with local semantic retrieval.
 - **Long-Term Project Memory**: Persists terminology conventions, writing preferences, and project facts across sessions.
 - **Reusable Local Skills & MCP**: Save repeatable drafting, review, or formatting workflows as local Skills and extend capabilities via **Model Context Protocol (MCP)**.
@@ -87,17 +88,17 @@ Compare multi-column documents with extracted text, merged tables, LaTeX equatio
 - **Start in 15 Seconds (Hosted AI)**
   - Sign in with your email and a 6-digit verification code — no credit card required.
   - New eligible accounts receive **$2 in free starter credits**.
-  - Hosted inference is powered by **Google Gemini** with hard spending caps to prevent surprise bills.
+  - Hosted AI is offered with hard spending caps to prevent surprise bills.
 - **Zero-Lock-in BYOK & Local Models (`$0` forever)**
-  - Configure your own API keys at zero DocPivot markup: **OpenAI**, **Google Gemini**, **OpenRouter**, and **Groq**.
+  - Configure your own OpenAI-compatible LLM API keys at zero DocPivot markup.
   - Connect keyless local runtimes directly: **Ollama**, **LM Studio**, and **vLLM**.
-- **Privacy Boundary**: Project files, drafts, spreadsheets, slide decks, PDFs, and local indexes stay inside `~/DocPivot`. Only the excerpt or context required for an explicit prompt is sent over TLS to your active model provider. See [SECURITY.md](SECURITY.md) for full details.
+- **Privacy Boundary**: New projects default to `~/DocPivot`; existing folders opened in place stay where they are while DocPivot stores local project metadata, indexes, and backups inside that folder. Only your prompt and the excerpt or context required for an explicit action are sent over TLS to your active model provider (optional Embeddings, Vision, and Reranking features use DocPivot cloud when enabled). See [SECURITY.md](SECURITY.md) for full details.
 
 ---
 
 ## Pricing
 
-Every plan includes all six native editors, local `~/DocPivot` storage, and full BYOK / local model support.
+Every plan includes all six native editors, local storage (`~/DocPivot` for new projects or your existing folder in place), and full BYOK / local model support.
 
 | Plan | Price | Hosted AI Credits | Expiration | Notes |
 | :--- | :--- | :--- | :--- | :--- |
@@ -116,23 +117,23 @@ All installers are cryptographically signed, and macOS builds are notarized by A
 
 | Platform | Direct CDN Download (`dl.docpivot.app`) | Requirements |
 | :--- | :--- | :--- |
-| **macOS (Apple Silicon)** | [`DocPivot-1.0.0-arm64.dmg`](https://dl.docpivot.app/releases/v1.0.0/DocPivot-1.0.0-arm64.dmg) | M1, M2, M3, M4 Macs (macOS 13+) |
-| **Windows (x64)** | [`DocPivot-Setup-1.0.0-x64.exe`](https://dl.docpivot.app/releases/v1.0.0/DocPivot-Setup-1.0.0-x64.exe) | Windows 10 / 11 (64-bit) |
+| **macOS (Apple Silicon)** | [`DocPivot-1.0.2-arm64.dmg`](https://dl.docpivot.app/releases/v1.0.2/DocPivot-1.0.2-arm64.dmg) | M1, M2, M3, M4 Macs (macOS 13+) |
+| **Windows (x64)** | [`DocPivot-Setup-1.0.2-x64.exe`](https://dl.docpivot.app/releases/v1.0.2/DocPivot-Setup-1.0.2-x64.exe) | Windows 10 / 11 (64-bit) |
 
-Mirror downloads and release checksums are also published on [GitHub Releases](https://github.com/DocPivot/docpivot/releases).
+Mirror downloads and release checksums are also published on [GitHub Releases](https://github.com/DocPivot/docpivot/releases/latest).
 
 ### Verify Checksums (SHA-256)
 
-Compare the computed digest against the SHA-256 value published on the matching GitHub Release page (or in [CHANGELOG.md](CHANGELOG.md)):
+Compare the computed digest against the SHA-256 value published on the matching [GitHub Release](https://github.com/DocPivot/docpivot/releases/latest) page:
 
 ```bash
 # macOS (Apple Silicon)
-shasum -a 256 DocPivot-1.0.0-arm64.dmg
+shasum -a 256 DocPivot-1.0.2-arm64.dmg
 ```
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash .\DocPivot-Setup-1.0.0-x64.exe -Algorithm SHA256
+Get-FileHash .\DocPivot-Setup-1.0.2-x64.exe -Algorithm SHA256
 ```
 
 ---
@@ -150,9 +151,12 @@ Get-FileHash .\DocPivot-Setup-1.0.0-x64.exe -Algorithm SHA256
 
 - **Website**: [https://docpivot.app](https://docpivot.app)
 - **Pricing**: [https://docpivot.app/pricing/](https://docpivot.app/pricing/)
+- **Guides**: [https://docpivot.app/guides/](https://docpivot.app/guides/)
 - **Terms of Service**: [https://docpivot.app/terms/](https://docpivot.app/terms/)
 - **Privacy Policy**: [https://docpivot.app/privacy/](https://docpivot.app/privacy/)
 - **Refund Policy**: [https://docpivot.app/refund/](https://docpivot.app/refund/)
+- **YouTube Channel**: [https://www.youtube.com/@docpivot-app](https://www.youtube.com/@docpivot-app)
+- **Product Demo Video**: [https://www.youtube.com/watch?v=h-2B_hkTowo](https://www.youtube.com/watch?v=h-2B_hkTowo)
 - **Release Notes**: [CHANGELOG.md](CHANGELOG.md)
 - **Security Policy**: [SECURITY.md](SECURITY.md)
 
