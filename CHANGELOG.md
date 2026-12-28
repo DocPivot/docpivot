@@ -2,9 +2,51 @@
 
 All notable releases of **DocPivot** desktop installers are documented in this file.
 
-## [v1.0.2] - 2026-12-26
+## [v1.0.3] - 2026-12-28
 
 Current public release of DocPivot — the local-first AI workstation for Office files on macOS and Windows.
+
+### Installers
+
+| Platform | File | Distribution | Signing Status |
+| :--- | :--- | :--- | :--- |
+| macOS (Apple Silicon, M1–M4, macOS 13+) | `DocPivot-1.0.3-arm64.dmg` | [CDN](https://dl.docpivot.app/releases/v1.0.3/DocPivot-1.0.3-arm64.dmg) | Signed & Apple Notarized |
+| Windows 10 / 11 (64-bit x64) | `DocPivot-Setup-1.0.3-x64.exe` | [CDN](https://dl.docpivot.app/releases/v1.0.3/DocPivot-Setup-1.0.3-x64.exe) | Code-signed installer |
+
+Mirrors and checksums are attached to the corresponding [GitHub Release](https://github.com/DocPivot/docpivot/releases/tag/v1.0.3).
+
+### SHA-256 Checksums
+
+| File | SHA-256 |
+| :--- | :--- |
+| `DocPivot-1.0.3-arm64.dmg` | `c09f2795b64ecafa6010d6329b3731fc8def6225d60034cf56f33541af56e7b8` |
+| `DocPivot-Setup-1.0.3-x64.exe` | `d61a36fc6e2d53c329bbfb6550bf7ffd3fa79e5f1a866d4e9bce232c98713447` |
+
+Verify locally before installing:
+
+```bash
+# macOS
+shasum -a 256 DocPivot-1.0.3-arm64.dmg
+```
+
+```powershell
+# Windows (PowerShell)
+Get-FileHash .\DocPivot-Setup-1.0.3-x64.exe -Algorithm SHA256
+```
+
+### Highlights
+
+- Choose a chat model for image recognition and reuse its saved credentials.
+- Use tools in conversations with models that support the OpenAI Responses API.
+- Get clearer connection test results for custom models, including embedding and reranking services.
+- Improved spreadsheet rounding and `INDIRECT` formulas, and fixed references that could break when merging Office files.
+- Fixed Windows shortcuts and icons after reinstalling DocPivot on a different drive.
+
+---
+
+## [v1.0.2] - 2026-12-26
+
+Previous release of DocPivot — the local-first AI workstation for Office files on macOS and Windows. Superseded by [v1.0.3](https://github.com/DocPivot/docpivot/releases/tag/v1.0.3).
 
 ### Installers
 

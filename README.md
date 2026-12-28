@@ -22,7 +22,7 @@
 </p>
 
 <p>
-  <a href="#download"><strong>Download v1.0.2</strong></a> &middot;
+  <a href="#download"><strong>Download v1.0.3</strong></a> &middot;
   <a href="https://docpivot.app">Website</a> &middot;
   <a href="https://www.youtube.com/watch?v=h-2B_hkTowo">Demo Video</a> &middot;
   <a href="#pricing">Pricing</a> &middot;
@@ -117,8 +117,8 @@ All installers are cryptographically signed, and macOS builds are notarized by A
 
 | Platform | Direct CDN Download (`dl.docpivot.app`) | Requirements |
 | :--- | :--- | :--- |
-| **macOS (Apple Silicon)** | [`DocPivot-1.0.2-arm64.dmg`](https://dl.docpivot.app/releases/v1.0.2/DocPivot-1.0.2-arm64.dmg) | M1, M2, M3, M4 Macs (macOS 13+) |
-| **Windows (x64)** | [`DocPivot-Setup-1.0.2-x64.exe`](https://dl.docpivot.app/releases/v1.0.2/DocPivot-Setup-1.0.2-x64.exe) | Windows 10 / 11 (64-bit) |
+| **macOS (Apple Silicon)** | [`DocPivot-1.0.3-arm64.dmg`](https://dl.docpivot.app/releases/v1.0.3/DocPivot-1.0.3-arm64.dmg) | M1, M2, M3, M4 Macs (macOS 13+) |
+| **Windows (x64)** | [`DocPivot-Setup-1.0.3-x64.exe`](https://dl.docpivot.app/releases/v1.0.3/DocPivot-Setup-1.0.3-x64.exe) | Windows 10 / 11 (64-bit) |
 
 Mirror downloads and release checksums are also published on [GitHub Releases](https://github.com/DocPivot/docpivot/releases/latest).
 
@@ -128,12 +128,12 @@ Compare the computed digest against the SHA-256 value published on the matching 
 
 ```bash
 # macOS (Apple Silicon)
-shasum -a 256 DocPivot-1.0.2-arm64.dmg
+shasum -a 256 DocPivot-1.0.3-arm64.dmg
 ```
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash .\DocPivot-Setup-1.0.2-x64.exe -Algorithm SHA256
+Get-FileHash .\DocPivot-Setup-1.0.3-x64.exe -Algorithm SHA256
 ```
 
 ---
