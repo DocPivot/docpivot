@@ -2,53 +2,70 @@
 
 All notable releases of **DocPivot** desktop installers are documented in this file.
 
-## [v1.0.0] - 2026-12-23
+## [v1.0.2] - 2026-12-26
 
-Initial public release of DocPivot — the local-first AI workstation for Office files on macOS and Windows.
+Current public release of DocPivot — the local-first AI workstation for Office files on macOS and Windows.
 
 ### Installers
 
 | Platform | File | Distribution | Signing Status |
 | :--- | :--- | :--- | :--- |
-| macOS (Apple Silicon) | `DocPivot-1.0.0-arm64.dmg` | [CDN](https://dl.docpivot.app/releases/v1.0.0/DocPivot-1.0.0-arm64.dmg) | Signed & Apple Notarized |
-| Windows (x64) | `DocPivot-Setup-1.0.0-x64.exe` | [CDN](https://dl.docpivot.app/releases/v1.0.0/DocPivot-Setup-1.0.0-x64.exe) | Code-signed installer |
+| macOS (Apple Silicon, M1–M4, macOS 13+) | `DocPivot-1.0.2-arm64.dmg` | [CDN](https://dl.docpivot.app/releases/v1.0.2/DocPivot-1.0.2-arm64.dmg) | Signed & Apple Notarized |
+| Windows 10 / 11 (64-bit x64) | `DocPivot-Setup-1.0.2-x64.exe` | [CDN](https://dl.docpivot.app/releases/v1.0.2/DocPivot-Setup-1.0.2-x64.exe) | Code-signed installer |
 
-Mirrors are attached to the corresponding [GitHub Release](https://github.com/DocPivot/docpivot/releases/tag/v1.0.0).
+Mirrors and checksums are attached to the corresponding [GitHub Release](https://github.com/DocPivot/docpivot/releases/tag/v1.0.2).
 
 ### SHA-256 Checksums
+
+| File | SHA-256 |
+| :--- | :--- |
+| `DocPivot-1.0.2-arm64.dmg` | `97bf6dcf7fed13df9033ce33d22ec204a984876e58d41913d8abc7c44fb5e30b` |
+| `DocPivot-Setup-1.0.2-x64.exe` | `22d612c56c3c8976c1650336fef5efd0b814b611b9f48b151ad92d090a0e910a` |
+
+Verify locally before installing:
+
+```bash
+# macOS
+shasum -a 256 DocPivot-1.0.2-arm64.dmg
+```
+
+```powershell
+# Windows (PowerShell)
+Get-FileHash .\DocPivot-Setup-1.0.2-x64.exe -Algorithm SHA256
+```
+
+### Highlights
+
+- **Open existing folders in place (`⌘O` / `Ctrl+O`)**: Zero cloud storage for project files; new projects default to `~/DocPivot`.
+- **Six native editors**:
+  - **Word (`.docx`)**: Native OOXML Track Changes and margin comments reviewable inline in DocPivot or Microsoft Word, with 4 Western style sets (`Modern Business`, `Classic Report`, `Legal & Contract`, `Academic`) and OS-locale automatic US Letter or A4 page sizing.
+  - **Excel (`.xlsx`)**: Isolated local Pyodide WASM formula sandbox, Python verification, multi-sheet recalculation, and cell-range diff preview before saving.
+  - **PDF (`.pdf`)**: Local indexing, exact page citations, cross-document conflict checks, and PDF Annotation Mode (highlights and margin notes saved back to the file).
+  - **PowerPoint (`.pptx`)**: Slide editing aligned with local workbooks and notes.
+  - **Markdown (`.md`)**: Formatted and source editing with inline AI diffs, snapshot rollback, and PDF/Word export.
+  - **Canvas (`.qcanvas`)**: Editable data reports with KPI tables and charts plus whiteboard diagrams and approval flows.
+- **High-precision document parsing**: Multi-column layouts, merged tables, LaTeX equations, and scanned OCR side by side with exact page anchors and one-click Markdown export.
+- **Workstation capabilities**: Local Knowledge Base (PKB), long-term project Memory, reusable local Skills, Model Context Protocol (MCP) support, format-aware version history/backups, and built-in 4-file English sample project (`Schedule-B-Terms.pdf`, `Master-Services-Agreement.docx`, `Q4-Budget-Model.xlsx`, `Board-Briefing.pptx`).
+- **Model freedom & subscription-free billing**:
+  - `$2` free starter credits on email + 6-digit OTP sign-in (with hard spending caps; no credit card required).
+  - `$0` DocPivot usage fee for BYOK (OpenAI-compatible API keys / private gateways) or local models (`Ollama`, `LM Studio`, `vLLM`; provider billing applies separately).
+  - Optional Creem-processed one-time prepaid credit packs (`$5`, `$10`, `$25`, `$50`, or `$100` — never expiring, no subscriptions or automatic renewals).
+
+---
+
+## [v1.0.0] - 2026-12-23
+
+Initial public build of DocPivot for macOS (Apple Silicon) and Windows (x64). Superseded by [v1.0.2](https://github.com/DocPivot/docpivot/releases/tag/v1.0.2).
+
+### Historical SHA-256 Checksums
 
 | File | SHA-256 |
 | :--- | :--- |
 | `DocPivot-1.0.0-arm64.dmg` | `0a639fc9f836ed97c9049e62b95bed8a5bf1fbeee446b0559922564f95a53263` |
 | `DocPivot-Setup-1.0.0-x64.exe` | `56f5cb8c5e3297fa9c0773abbd1ae7da0386c7004489292bf6d379d50c4213a1` |
 
-Verify locally before installing:
-
-```bash
-# macOS
-shasum -a 256 DocPivot-1.0.0-arm64.dmg
-```
-
-```powershell
-# Windows (PowerShell)
-Get-FileHash .\DocPivot-Setup-1.0.0-x64.exe -Algorithm SHA256
-```
-
 ### Highlights
 
-- **Five native Office editors**:
-  - **Word (`.docx`)**: Native OOXML Track Changes (`Accept DocPivot Revisions` / `Reject DocPivot Revisions`), `word_code_edit` staged rewrites, 4 Western style sets (`Modern Business`, `Classic Report`, `Legal & Contract`, `Academic`), and OS-locale automatic US Letter or A4 page size on English Word export.
-  - **Excel (`.xlsx`)**: Isolated local Pyodide WASM formula sandbox (`excel_code_edit`), multi-sheet recalculation, and cell-range diff preview prior to saving.
-  - **PDF (`.pdf`)**: Local indexing, grounded Q&A with exact page citations, cross-document conflict checks, and PDF-to-Word conversion.
-  - **PowerPoint (`.pptx`)**: Slide copy and layout editing synced with source spreadsheets and notes.
-  - **Canvas (`.qcanvas`)**: Excalidraw-based whiteboard for approval flows, diagrams, and checklists.
-- **Project Workstation**:
-  - Dedicated `References/`, `Drafts/`, and `Deliverables/` three-folder workflow stored locally in `~/DocPivot`.
-  - Local Knowledge Base (PKB) and long-term project Memory.
-  - Reusable local Skills and Model Context Protocol (MCP) support.
-  - Format-aware version history: automatic snapshots and inline diffs for text/Markdown files (`.md`, `.markdown`, `.txt`, `.html`, `.htm`), plus original draft + 9 most recent local backups for binary `.docx` files.
-  - Built-in English Sample Project (`Schedule-B-Terms.pdf`, `Master-Services-Agreement.docx`, `Q4-Budget-Model.xlsx`, `Board-Briefing.pptx`).
-- **Model Freedom & Billing**:
-  - 15-second email + 6-digit OTP sign-in with `$2` free starter credits powered by Google Gemini (with hard spending caps).
-  - Free BYOK (`$0`) support for OpenAI, Google Gemini, OpenRouter, Groq, and keyless local Ollama, LM Studio, and vLLM.
-  - Optional Creem-processed one-time prepaid credit packs (`$5`, `$10`, `$25`, `$50`, or `$100` — never expiring, no subscriptions or automatic renewals).
+- Initial release of native Word, Excel, PDF, PowerPoint, Markdown, and Canvas editors in a local-first workspace.
+- Local Knowledge Base (PKB), long-term project Memory, reusable local Skills, MCP support, and format-aware version history/backups.
+- Email + 6-digit OTP sign-in with `$2` free starter credits, `$0` BYOK / local model support, and Creem one-time prepaid credit packs.
