@@ -93,8 +93,8 @@ Previous release of DocPivot — the local-first AI workstation for Office files
 
 | Platform | File | Distribution | Signing Status |
 | :--- | :--- | :--- | :--- |
-| macOS (Apple Silicon, M1–M4, macOS 13+) | `DocPivot-1.0.2-arm64.dmg` | [CDN](https://dl.docpivot.app/releases/v1.0.2/DocPivot-1.0.2-arm64.dmg) | Signed & Apple Notarized |
-| Windows 10 / 11 (64-bit x64) | `DocPivot-Setup-1.0.2-x64.exe` | [CDN](https://dl.docpivot.app/releases/v1.0.2/DocPivot-Setup-1.0.2-x64.exe) | Code-signed installer |
+| macOS (Apple Silicon, M1–M4, macOS 13+) | `DocPivot-1.0.2-arm64.dmg` | [GitHub Release](https://github.com/DocPivot/docpivot/releases/download/v1.0.2/DocPivot-1.0.2-arm64.dmg) | Signed & Apple Notarized |
+| Windows 10 / 11 (64-bit x64) | `DocPivot-Setup-1.0.2-x64.exe` | [GitHub Release](https://github.com/DocPivot/docpivot/releases/download/v1.0.2/DocPivot-Setup-1.0.2-x64.exe) | Code-signed installer |
 
 Mirrors and checksums are attached to the corresponding [GitHub Release](https://github.com/DocPivot/docpivot/releases/tag/v1.0.2).
 
