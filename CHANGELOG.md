@@ -2,9 +2,50 @@
 
 All notable releases of **DocPivot** desktop installers are documented in this file.
 
-## [v1.0.3] - 2026-12-28
+## [v1.0.4] - 2026-12-31
 
 Current public release of DocPivot — the local-first AI workstation for Office files on macOS and Windows.
+
+### Installers
+
+| Platform | File | Distribution | Signing Status |
+| :--- | :--- | :--- | :--- |
+| macOS (Apple Silicon, M1–M4, macOS 13+) | `DocPivot-1.0.4-arm64.dmg` | [CDN](https://dl.docpivot.app/releases/v1.0.4/DocPivot-1.0.4-arm64.dmg) | Signed & Apple Notarized |
+| Windows 10 / 11 (64-bit x64) | `DocPivot-Setup-1.0.4-x64.exe` | [CDN](https://dl.docpivot.app/releases/v1.0.4/DocPivot-Setup-1.0.4-x64.exe) | Code-signed installer |
+
+Mirrors and checksums are attached to the corresponding [GitHub Release](https://github.com/DocPivot/docpivot/releases/tag/v1.0.4).
+
+### SHA-256 Checksums
+
+| File | SHA-256 |
+| :--- | :--- |
+| `DocPivot-1.0.4-arm64.dmg` | `78549ed7fc91fc12b8d2ba39f1003b16b8f8cabb8e782d8999fa7e069a3decd2` |
+| `DocPivot-Setup-1.0.4-x64.exe` | `266a16e3ed2e0c9523b905ecbf00af1c796783c57bfbb1510a1fb06726d20a74` |
+
+Verify locally before installing:
+
+```bash
+# macOS
+shasum -a 256 DocPivot-1.0.4-arm64.dmg
+```
+
+```powershell
+# Windows (PowerShell)
+Get-FileHash .\DocPivot-Setup-1.0.4-x64.exe -Algorithm SHA256
+```
+
+### Highlights
+
+- **Local-first guest mode**: Open existing folders or the sample workspace directly and configure BYOK / local models without mandatory sign-in, with on-demand email OTP sign-in and hardened session isolation.
+- **Slimmer installers (>50% smaller)**: macOS (`201 MB`) and Windows (`183 MB`) installers now ship without bundling the optional native microVM runtime. Download, hot-mount without restart, cancel, or uninstall the Extended Sandbox Runtime (`Microsandbox v0.6.18`) from Settings whenever needed — reused across future app updates.
+- **Excel sandbox & Office reliability**: Improved sandbox startup synchronization, worksheet name lookups, sample workbook compatibility, Office merge reference guards, and PowerPoint auto-fit text alignment.
+- **Polish & fixes**: Localized project deadlines, offline/guest account tier refresh guards, and launcher sidebar sign-in alignment.
+
+---
+
+## [v1.0.3] - 2026-12-28
+
+Previous release of DocPivot — the local-first AI workstation for Office files on macOS and Windows. Superseded by [v1.0.4](https://github.com/DocPivot/docpivot/releases/tag/v1.0.4).
 
 ### Installers
 
